@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Immersion 12 Portfolio Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Work Immersion 12 Portfolio</h1>
+            <p class="subtitle">Comprehensive Review Quiz</p>
+        </header>
+
+        <div id="quiz-container">
+            <div id="start-screen" class="screen active">
+                <h2>Welcome to Your Reviewer!</h2>
+                <p>This quiz covers all 4 lessons:</p>
+                <ul>
+                    <li>Lesson 1: Safety in the Workplace</li>
+                    <li>Lesson 2: Workplace Rights and Responsibilities</li>
+                    <li>Lesson 3: Confidentiality in the Workplace</li>
+                    <li>Lesson 4: Effective Conflict Resolution and Teamwork Skills</li>
+                </ul>
+                <p class="info">Total Questions: <strong>40</strong></p>
+                <p class="info">Time: <strong>Unlimited</strong></p>
+                <button id="start-btn" class="btn btn-primary">Start Quiz</button>
+            </div>
+
+            <div id="quiz-screen" class="screen">
+                <div class="progress-bar">
+                    <div id="progress" class="progress-fill"></div>
+                </div>
+                <div class="question-info">
+                    <span id="question-number">Question 1 of 40</span>
+                    <span id="lesson-tag" class="lesson-tag">Lesson 1</span>
+                </div>
+                
+                <div id="question-container">
+                    <h2 id="question-text"></h2>
+                    <div id="options-container"></div>
+                </div>
+
+                <div class="quiz-controls">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>Previous</button>
+                    <button id="next-btn" class="btn btn-primary">Next</button>
+                </div>
+            </div>
+
+            <div id="result-screen" class="screen">
+                <h2>Quiz Complete!</h2>
+                <div class="result-summary">
+                    <div class="score-circle">
+                        <div class="score-text">
+                            <span id="score-percentage">0%</span>
+                            <p>Score</p>
+                        </div>
+                    </div>
+                    <div class="result-details">
+                        <p><strong>Correct Answers:</strong> <span id="correct-count">0</span></p>
+                        <p><strong>Wrong Answers:</strong> <span id="wrong-count">0</span></p>
+                        <p><strong>Total Questions:</strong> <span id="total-count">40</span></p>
+                    </div>
+                </div>
+
+                <div class="lesson-breakdown">
+                    <h3>Performance by Lesson</h3>
+                    <div id="lesson-stats"></div>
+                </div>
+
+                <div class="result-actions">
+                    <button id="review-btn" class="btn btn-secondary">Review Answers</button>
+                    <button id="restart-btn" class="btn btn-primary">Restart Quiz</button>
+                </div>
+            </div>
+
+            <div id="review-screen" class="screen">
+                <h2>Answer Review</h2>
+                <div id="review-container"></div>
+                <button id="back-to-results-btn" class="btn btn-primary">Back to Results</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
